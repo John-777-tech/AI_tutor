@@ -1,0 +1,16 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Course materials and transcript data are not part of the code release.
+ticks/*.pdf
+data/
+results/
+*.xlsx
+
+# Google Cloud local credentials.
+application_default_credentials.json
+

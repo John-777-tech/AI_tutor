@@ -1,0 +1,15 @@
+{
+  "1": ["Simple Classifier", "tick1.pdf"],
+  "2": ["Naive Bayes Classifier", "tick2.pdf"],
+  "3": ["Statistical Laws of Language", "tick3.pdf"],
+  "4": ["Statistical Testing", "tick4.pdf"],
+  "5": ["Cross-Validation and Evaluation Sets", "tick5.pdf"],
+  "6": ["Uncertainty and Human Agreement", "task6.pdf"],
+  "7": ["Properties of Networks", "task7.pdf"],
+  "8": ["Betweenness", "tick8.pdf"],
+  "9": ["Training the HMM", "tick9.pdf"],
+  "10": ["Viterbi Algorithm", "tick10.pdf"],
+  "11": ["Clustering with K-means", "Tick 11_ clustering with K-means.pdf"],
+  "12": ["Evaluation of Clustering", "Tick 12_ Evaluation of clustering.pdf"]
+}
+
