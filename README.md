@@ -1,4 +1,20 @@
-# Gemini Cambridge Supervision Tutor Evaluation
+# AI Tutor experiments
+
+## Gemma 31B: next 30 transcripts
+
+The [Gemma full-human-history evaluation handoff](gemma31b_eval_next30/README.md)
+contains the V3 tutoring policy, Tick materials, the 30 selected source transcript
+workbooks, and portable input-preparation, ICL/SFT-generation and Excel-export scripts.
+It covers screenshot rows 34–63: 753 matched turns and 1,506 expected model responses.
+
+**The trained Gemma SFT adapter weights are not included yet.** Their server source
+and explicit missing status are recorded in
+[model_artifacts.json](gemma31b_eval_next30/model_artifacts.json).
+ICL can run once the separately obtained base model is available; SFT additionally
+requires the actual trained adapter. No new 30-transcript generation is claimed
+complete by this upload.
+
+## Original Gemini evaluation
 
 This repository contains the Gemini tutor prompts and transcript-replay code
 used to compare two prompting conditions:
@@ -22,9 +38,10 @@ evaluation reference.
 - `replay.py`: matched transcript-replay runner.
 - `ticks.example.json`: example tick-to-PDF catalogue.
 
-Course PDFs, coded transcripts, credentials, and generated responses are not
-included. Keep these materials outside version control unless their release has
-been separately authorised.
+The original Gemini demo does not include course PDFs, coded transcripts,
+credentials, or generated responses. The separate Gemma handoff directory now
+contains the 30 source transcripts and Tick text materials explicitly requested
+for this repository. Credentials and generated evaluation outputs remain excluded.
 
 ## Requirements
 
@@ -121,4 +138,5 @@ For a fair comparison:
 4. Do not place the target human reply in the Gemini input.
 5. Retain noise and fillers consistently across conditions.
 6. Evaluate all candidate replies against the same dialogue evidence and tick.
+
 
