@@ -1,0 +1,8 @@
+{
+  "included": false,
+  "status": "not_retrieved_from_server",
+  "size_bytes": null,
+  "sha256": null,
+  "required_files": ["adapter_config.json", "adapter_model.safetensors"],
+  "original_checkpoint": "gemma4-response-only-41946735/final_adapter"
+}
