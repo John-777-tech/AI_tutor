@@ -1,0 +1,36 @@
+{
+  "base_model": {
+    "repository": "google/gemma-4-31B-it",
+    "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+    "architecture": "Gemma4ForConditionalGeneration",
+    "included_in_this_repository": false,
+    "source": "Previously recorded Gemma experiment manifest"
+  },
+  "sft_adapter": {
+    "checkpoint": "gemma4-response-only-41946735/final_adapter",
+    "original_server": "login-icelake.hpc.cam.ac.uk",
+    "original_path": "/rds/user/yz977/hpc-work/teacher-model-comparison-20261125/outputs/gemma4-response-only-41946735/final_adapter",
+    "included_in_this_repository": false,
+    "size_bytes": null,
+    "weights_sha256": null,
+    "status": "not_retrieved",
+    "last_successful_server_check": "2026-12-14: RDS unavailable during announced 7-22 December maintenance",
+    "retrieval_attempt_2026_12_16": "Previous SSH control connection expired; noninteractive SSH requires fresh authentication",
+    "note": "This is the previously used recorded checkpoint. Its size, contents, and whether it is still the latest checkpoint require a new server check."
+  },
+  "sft_data": {
+    "train_screenshot_rows": [2, 28],
+    "invalid_train_transcripts_excluded": ["260209_1446.vibevoice.xlsx", "260213_1530.vibevoice.xlsx"],
+    "train_transcripts": 25,
+    "validation_screenshot_rows": [29, 33],
+    "validation_transcripts": 5,
+    "train_examples": 708,
+    "validation_examples": 151,
+    "train_sha256": "33a33f1ee676e017093c596032ab7f0dd31e062be9e54bfb6c03b79ec9f3f5e3",
+    "validation_sha256": "cb4765f8c229a058b3dcce09d9fe74dd96c1a7a790aaa969c519e5a10e3fe448"
+  },
+  "environment": {
+    "source": "Original setup script, not a newly retrieved server environment freeze",
+    "torch": "2.14.1", "torchvision": "0.29.1", "transformers": "5.24.1", "peft": "0.22.0"
+  }
+}

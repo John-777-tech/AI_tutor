@@ -1,0 +1,61 @@
+{
+  "version": "gemma31b-next30-rows34-63-v1",
+  "selection_basis": "User screenshot: Excel rows 34 through 63 inclusive, in the supplied order",
+  "train_rows": [
+    2,
+    28
+  ],
+  "validation_rows": [
+    29,
+    33
+  ],
+  "evaluation_rows": [
+    34,
+    63
+  ],
+  "transcript_ids": [
+    "260220_1440",
+    "260227_1440",
+    "260227_1530",
+    "260227_1542",
+    "260227_1557",
+    "260227_1625",
+    "260302_1457",
+    "260302_1517",
+    "260302_1535",
+    "260302_1540",
+    "260302_1547",
+    "260306_1507",
+    "260306_1513",
+    "260306_1519",
+    "260306_1531",
+    "260306_1555",
+    "260306_1604",
+    "260309_1450",
+    "260313_1445",
+    "260313_1455",
+    "260313_1503",
+    "260313_1519",
+    "260313_1535",
+    "260313_1556",
+    "260313_1608",
+    "260313_1617",
+    "260316_1408",
+    "260316_1409",
+    "260316_1414",
+    "260316_1417 (1)"
+  ],
+  "conditions": [
+    "Gemma 31B ICL",
+    "Gemma 31B SFT"
+  ],
+  "icl_definition": "Existing V3 prompt-only condition, with current Tick handout; no added few-shot examples",
+  "protocol": "complete human history through current student turn; current human target held out; model outputs never inserted into later history",
+  "shards": 6,
+  "generation": {
+    "max_input_tokens": 32768,
+    "max_new_tokens": 256,
+    "do_sample": false,
+    "enable_thinking": false
+  }
+}

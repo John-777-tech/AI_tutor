@@ -1,0 +1,223 @@
+{
+  "transcripts": [
+    {
+      "source_file": "260220_1440.vibevoice.xlsx",
+      "screenshot_row": 34,
+      "cases": 26,
+      "sha256": "3f27db2efb8c493e26da7f7e695b724dddab720428a9e7c8e8a044a52efa16dc",
+      "bytes": 21846
+    },
+    {
+      "source_file": "260227_1440.vibevoice.xlsx",
+      "screenshot_row": 35,
+      "cases": 41,
+      "sha256": "f4f7d7ce43f310a18e42b4cf28db61fcd672c50ee3d7cfcf7504992b278b6bad",
+      "bytes": 26165
+    },
+    {
+      "source_file": "260227_1530.vibevoice.xlsx",
+      "screenshot_row": 36,
+      "cases": 34,
+      "sha256": "2e7d8b192e0f3e2567b5c53cce3dc27faec8a58153546511737dd6b72fa2dba9",
+      "bytes": 25221
+    },
+    {
+      "source_file": "260227_1542.vibevoice.xlsx",
+      "screenshot_row": 37,
+      "cases": 43,
+      "sha256": "506f0b10056b474a005e0fe8ddd1600c5be820c59ebeaa05a5e96a11d8ee6642",
+      "bytes": 27005
+    },
+    {
+      "source_file": "260227_1557.vibevoice.xlsx",
+      "screenshot_row": 38,
+      "cases": 25,
+      "sha256": "dfa346c70c6898406a9a976ebcd1df30850db55289b1d5864fdc5c91ae12a602",
+      "bytes": 23161
+    },
+    {
+      "source_file": "260227_1625.vibevoice.xlsx",
+      "screenshot_row": 39,
+      "cases": 17,
+      "sha256": "7d96ec869a4b48f6b775248adbc954f7a5375c7ed0f4b42496247ad025c7194e",
+      "bytes": 20081
+    },
+    {
+      "source_file": "260302_1457.vibevoice.xlsx",
+      "screenshot_row": 40,
+      "cases": 43,
+      "sha256": "c45d0c77114ab282d42e50557deac1f2b2dcc78655ae026fba9e6711d1b66e4d",
+      "bytes": 29844
+    },
+    {
+      "source_file": "260302_1517.vibevoice.xlsx",
+      "screenshot_row": 41,
+      "cases": 21,
+      "sha256": "5daa8e3d97c338b3404fc4ce46b3031298e101e0b2bc902d1c06333c30dba56b",
+      "bytes": 19300
+    },
+    {
+      "source_file": "260302_1535.vibevoice.xlsx",
+      "screenshot_row": 42,
+      "cases": 15,
+      "sha256": "a5f644c8ba42e4e1b7ce5e4b54559dba1b4a679a3b35e72efb2664e444db44fd",
+      "bytes": 17033
+    },
+    {
+      "source_file": "260302_1540.vibevoice.xlsx",
+      "screenshot_row": 43,
+      "cases": 15,
+      "sha256": "eb7a49171aeed418d1c95eb63e4729ab0394b35777eb06328d543080576585f9",
+      "bytes": 17897
+    },
+    {
+      "source_file": "260302_1547.vibevoice.xlsx",
+      "screenshot_row": 44,
+      "cases": 15,
+      "sha256": "c66d5f776ef4f788e8cc844e64f61864a8b2890d73aded6cb4c1143ffd3d81ac",
+      "bytes": 16675
+    },
+    {
+      "source_file": "260306_1507.vibevoice.xlsx",
+      "screenshot_row": 45,
+      "cases": 18,
+      "sha256": "d6f7fa88fbcfbdde557cf984846f2c5311d87a4f1006c31886c50544fc5afa1d",
+      "bytes": 19475
+    },
+    {
+      "source_file": "260306_1513.vibevoice.xlsx",
+      "screenshot_row": 46,
+      "cases": 11,
+      "sha256": "d9efcb4527b380c23bd042c6d078cb556fc31e0fdb3aef83e9dfcc67075c4478",
+      "bytes": 17881
+    },
+    {
+      "source_file": "260306_1519.vibevoice.xlsx",
+      "screenshot_row": 47,
+      "cases": 20,
+      "sha256": "b840b6929740fe462069fe0cfcbc3c380b67b5eea138e9f12fceb98a266b2567",
+      "bytes": 19061
+    },
+    {
+      "source_file": "260306_1531.vibevoice.xlsx",
+      "screenshot_row": 48,
+      "cases": 26,
+      "sha256": "eadc7d6278c0cd51114d374c6ba167199c654180672a1a12d82af80727f825e9",
+      "bytes": 25831
+    },
+    {
+      "source_file": "260306_1555.vibevoice.xlsx",
+      "screenshot_row": 49,
+      "cases": 25,
+      "sha256": "a0f1dad29ad00e7a5d3bdcb97f548dace5e0a09e9d1b6ae72f4765919682e4e1",
+      "bytes": 21354
+    },
+    {
+      "source_file": "260306_1604.vibevoice.xlsx",
+      "screenshot_row": 50,
+      "cases": 21,
+      "sha256": "7a9ab8e1adcea599e4aa8733220f34a6aa35f74f246b70e833cbc491777cd73d",
+      "bytes": 18926
+    },
+    {
+      "source_file": "260309_1450.vibevoice.xlsx",
+      "screenshot_row": 51,
+      "cases": 26,
+      "sha256": "5befada5cdfb2b737ba5de51620ab77ff70fd8a9c2a1c9f9c538a17bec661b68",
+      "bytes": 20902
+    },
+    {
+      "source_file": "260313_1445.vibevoice.xlsx",
+      "screenshot_row": 52,
+      "cases": 24,
+      "sha256": "caec020cceb45abd32e2b2c34eb142b960a88641cb2dfddfbd68dd0b8e341e3b",
+      "bytes": 21578
+    },
+    {
+      "source_file": "260313_1455.vibevoice.xlsx",
+      "screenshot_row": 53,
+      "cases": 28,
+      "sha256": "cd7ea465cb7b707112047c721a77d3012bd1589a903c093d8ac5664681ac1ca0",
+      "bytes": 21275
+    },
+    {
+      "source_file": "260313_1503.vibevoice.xlsx",
+      "screenshot_row": 54,
+      "cases": 37,
+      "sha256": "260e5476ae4c2cee995f813ae77e7814554bdce7bd8a919a7e508a4c67b792ea",
+      "bytes": 27454
+    },
+    {
+      "source_file": "260313_1519.vibevoice.xlsx",
+      "screenshot_row": 55,
+      "cases": 41,
+      "sha256": "dfa792ddf5ac397018869354c2a724ad4d2c75905e79c5b4febd4f774a278f9e",
+      "bytes": 27279
+    },
+    {
+      "source_file": "260313_1535.vibevoice.xlsx",
+      "screenshot_row": 56,
+      "cases": 70,
+      "sha256": "9cd410d3c57ad3717d9402fe5f20d7bac4bd19f3e5094ce137fb1a3ad64e7237",
+      "bytes": 34133
+    },
+    {
+      "source_file": "260313_1556.vibevoice.xlsx",
+      "screenshot_row": 57,
+      "cases": 21,
+      "sha256": "de3b7776b85e0dcaad59cf545e457cd7da67382b9c3277523f6ea267a8f6f13c",
+      "bytes": 20689
+    },
+    {
+      "source_file": "260313_1608.vibevoice.xlsx",
+      "screenshot_row": 58,
+      "cases": 18,
+      "sha256": "84b460a0714f0590a19fd4cf4a8dde50cebf201e062e814fedeb25cd7eb503ec",
+      "bytes": 18899
+    },
+    {
+      "source_file": "260313_1617.vibevoice.xlsx",
+      "screenshot_row": 59,
+      "cases": 15,
+      "sha256": "a5501886427dac68681f296d3eb589d65c1d0da1ca6fce30fd45be57985d54f4",
+      "bytes": 18469
+    },
+    {
+      "source_file": "260316_1408.vibevoice.xlsx",
+      "screenshot_row": 60,
+      "cases": 17,
+      "sha256": "82c0851de193ca1a408220e66128be8efcee9a5bd60ca685416184c4977fc202",
+      "bytes": 20643
+    },
+    {
+      "source_file": "260316_1409.vibevoice.xlsx",
+      "screenshot_row": 61,
+      "cases": 19,
+      "sha256": "135f76e645ce4e0965cb236ad8ef4dfc27cca71ab0d00a176bb3eea0b4961366",
+      "bytes": 17960
+    },
+    {
+      "source_file": "260316_1414.vibevoice.xlsx",
+      "screenshot_row": 62,
+      "cases": 9,
+      "sha256": "e74fad8d76090e01de648bb353082090d450bd79ce8e29d34787af899e6ad38b",
+      "bytes": 14729
+    },
+    {
+      "source_file": "260316_1417 (1).vibevoice.xlsx",
+      "screenshot_row": 63,
+      "cases": 12,
+      "sha256": "25ab9a1d36c53c038622a119c213a1b794049fde4b96c6bafbd3c92d7ba00cb5",
+      "bytes": 16986
+    }
+  ],
+  "transcript_count": 30,
+  "case_count": 753,
+  "expected_responses": 1506,
+  "original_sft_content_overlap_check": [],
+  "row63_row64_duplicate_check": {
+    "selected": "260316_1417 (1).vibevoice.xlsx",
+    "unselected": "260316_1417.vibevoice.xlsx",
+    "identical_human_dialogue": false
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "version": "first30-response-only-v1",
+  "selection_basis": "Spreadsheet rows 2-28 for train after excluding two invalid transcripts; rows 29-33 for validation",
+  "excluded_invalid": [
+    "260209_1446.vibevoice.xlsx",
+    "260213_1530.vibevoice.xlsx"
+  ],
+  "train": [
+    "26_02_02_ar2232.vibevoice.xlsx",
+    "130615_004.vibevoice.xlsx",
+    "130615_005.vibevoice.xlsx",
+    "260202_001_mk2008.vibevoice.xlsx",
+    "260202_003_ec806.vibevoice.xlsx",
+    "260202_003_mk2008.vibevoice.xlsx",
+    "260202_1524.vibevoice.xlsx",
+    "260202_1529.vibevoice.xlsx",
+    "260202_1543.vibevoice.xlsx",
+    "260202_1600_ec806.vibevoice.xlsx",
+    "260202_1616_ec806.vibevoice.xlsx",
+    "260202_1624_ec806.vibevoice.xlsx",
+    "260202_1643_mk2008.vibevoice.xlsx",
+    "260206_1451.vibevoice.xlsx",
+    "260206_1459.vibevoice.xlsx",
+    "260206_1514.vibevoice.xlsx",
+    "260209_1438.vibevoice.xlsx",
+    "260209_1452.vibevoice.xlsx",
+    "260213_002.vibevoice.xlsx",
+    "260213_1448.vibevoice.xlsx",
+    "260213_1450.vibevoice.xlsx",
+    "260213_1459.vibevoice.xlsx",
+    "260213_1512.vibevoice.xlsx",
+    "260213_1539.vibevoice.xlsx",
+    "260213_1543.vibevoice.xlsx"
+  ],
+  "validation": [
+    "260213_1547.vibevoice.xlsx",
+    "260213_1626.vibevoice.xlsx",
+    "260216_1435.vibevoice.xlsx",
+    "260216_1447.vibevoice.xlsx",
+    "260216_1559.vibevoice.xlsx"
+  ]
+}
