@@ -3,9 +3,10 @@
 ## Gemma 31B: next 30 transcripts
 
 The [Gemma full-human-history evaluation handoff](gemma31b_eval_next30/README.md)
-contains the V3 tutoring policy, Tick materials, the 30 selected source transcript
-workbooks, and portable input-preparation, ICL/SFT-generation and Excel-export scripts.
-It covers screenshot rows 34–63: 753 matched turns and 1,506 expected model responses.
+contains the V3 tutoring policy, Tick materials, and the scripts for preparing
+inputs, generating ICL/SFT responses, and exporting Excel files. To reproduce the
+753 turns from the 30 selected transcripts, obtain the source workbooks privately
+from the project owner and follow the handoff instructions.
 
 **The trained Gemma SFT adapter weights are not included yet.** Their server source
 and explicit missing status are recorded in
@@ -38,10 +39,8 @@ evaluation reference.
 - `replay.py`: matched transcript-replay runner.
 - `ticks.example.json`: example tick-to-PDF catalogue.
 
-The original Gemini demo does not include course PDFs, coded transcripts,
-credentials, or generated responses. The separate Gemma handoff directory now
-contains the 30 source transcripts and Tick text materials explicitly requested
-for this repository. Credentials and generated evaluation outputs remain excluded.
+The Gemini demo uses a local copy of the course PDFs. The Gemma handoff includes
+Tick text materials and uses workbooks supplied privately by the project owner.
 
 ## Requirements
 

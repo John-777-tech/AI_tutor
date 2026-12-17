@@ -14,3 +14,5 @@ adapters/*
 .env
 *.pem
 *.key
+
+/data/transcripts/

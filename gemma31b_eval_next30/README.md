@@ -3,8 +3,8 @@
 本目录是可转交给同事的评测包：按截图第 34–63 行选取 30 个 transcript，
 共 753 个逐轮评测样本。Gemma 31B ICL 与 Gemma 31B SFT 各生成 753 条回答。
 
-**当前状态：policy、Tick 材料、30 个原始 Excel transcript 和整套脚本已包含。
-Gemma 基础模型和训练后的 SFT adapter 权重尚未包含。** adapter 的大小及校验值
+**先从项目负责人处私下取得 30 份原始 Excel。** 本目录提供 policy、Tick 材料和评测脚本。
+Gemma 基础模型需要单独下载，SFT 还需要另行取得训练后的 adapter 权重。adapter 的大小及校验值
 尚未从服务器读取，详见 [model_artifacts.json](model_artifacts.json) 和
 [adapters/STATUS.json](adapters/STATUS.json)。没有 adapter 时可先运行 ICL 条件。
 
@@ -34,7 +34,7 @@ ICL 只加载基础模型；SFT 在同一基础模型上加载训练好的 adapt
 
 ## 文件
 
-- `data/transcripts/`：30 个原始 transcript Excel，逐个附有 SHA-256 校验值。
+- `data/transcripts/`：在本机解压后放入 30 份原始 Excel 的目录。脚本会逐个校验 SHA-256。
 - `selection.json`：截图第 34–63 行的顺序，最后一份保留文件名中的 `(1)`。
 - `source_manifest.json`：来源文件、大小、逐文件样本数与校验值。
 - `sft_split.json`：原 SFT 的 25 个有效 train transcript 和 5 个 validation transcript。
@@ -44,12 +44,11 @@ ICL 只加载基础模型；SFT 在同一基础模型上加载训练好的 adapt
 - `run_slurm.sbatch`：可选的 Cambridge Ampere 提交脚本，最多同时占用 2 个 GPU。
 - `fetch_adapter.sh`、`adapter_inventory.py`、`publish_adapter_release.sh`：服务器恢复后取回、检查并发布 adapter 的辅助脚本。
 
-原始 transcript 按用户要求存放在此公开 GitHub 仓库。没有上传密码、API token、
-SSH socket、评分者账号、HF 访问令牌或原始训练数据文件。
+原始 transcript、生成的逐轮输入及评测输出请存放在本机或项目获准的存储位置。
 
 ## 1. 准备输入
 
-在本目录执行，Python 3.11 或更新版本：
+用 Python 3.11 或更新版本。先在本目录解压项目负责人私下提供的 ZIP，把 30 份 `.xlsx` 文件放到 `data/transcripts/`，并保留原文件名。也可以用 `python prepare_inputs.py --source-dir /path/to/transcripts` 指定解压目录。
 
 ```bash
 python -m venv .venv
